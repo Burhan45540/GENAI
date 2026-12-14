@@ -1,0 +1,11 @@
+streamlit 
+groq
+python-dotenv
+pandas 
+pyodbc
+langchain
+langchain-community
+langchain-groq
+langchain-classic
+sqlalchemy
+langgraph
