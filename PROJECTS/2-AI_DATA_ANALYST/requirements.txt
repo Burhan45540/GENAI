@@ -20,3 +20,4 @@ uv
 plotly
 pandas
 streamlit
+pdfplumber
